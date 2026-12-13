@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CV Enhancer – Find the skills your CV is missing</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<header class="nav"><a class="logo" href="#home">CV Enhancer</a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#features">Features</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<section id="home" class="hero">
+  <div>
+    <h1>See which skills your CV is missing for the job you want.</h1>
+    <p class="lead">Upload your CV, pick a role, and get a skill match score with a clear list of what to add or strengthen.</p>
+    <a class="btn" href="#analyse">Analyse Your CV</a>
+  </div>
+  <div class="paper" aria-hidden="true">
+    <b>Asha Verma</b><small>B.Tech CSE, 2nd year</small>
+    <p>Built a student portal with <mark class="ok">Python</mark> and <mark class="ok">Flask</mark>, storing data in <mark class="ok">SQL</mark>. Wrote <mark class="ok">Java</mark> programs for <mark class="ok">Data Structures and Algorithms</mark>.</p>
+    <p>Not yet shown: <mark class="no">Git</mark> <mark class="no">REST API</mark> <mark class="no">Django</mark></p>
+  </div>
+</section>
+
+<section id="analyse" class="panel">
+  <h2>Analyse your CV</h2>
+  <form id="form" enctype="multipart/form-data">
+    <label class="drop" for="cv"><span>Choose your CV (PDF, up to 5 MB)</span><strong id="fname">No file chosen</strong></label>
+    <input id="cv" name="cv" type="file" accept="application/pdf,.pdf" hidden>
+    <label for="role">Job role</label>
+    <select id="role" name="role">{% for r in roles %}<option>{{ r }}</option>{% endfor %}</select>
+    <label for="jd">Job description <span class="muted">(optional – if it names skills, it replaces the role above)</span></label>
+    <textarea id="jd" name="job_description" rows="4" placeholder="Paste a job description here"></textarea>
+    <button class="btn" id="analyseBtn" disabled>Analyse CV</button>
+    <p id="msg" class="error" role="alert"></p>
+  </form>
+</section>
+
+<section id="results" class="panel" hidden></section>
+
+<section id="about" class="panel"><h2>About</h2>
+<p>CV Enhancer helps students and job seekers see how their CV lines up with the roles they want. It reads the text of your PDF, finds the technical skills in it, and compares them with the skills that role asks for.</p></section>
+
+<section id="features" class="panel"><h2>Features</h2>
+<div class="grid">
+<div><h3>PDF reading</h3><p>Extracts text from your CV on the server. Nothing is stored.</p></div>
+<div><h3>Skill detection</h3><p>Recognises 30+ skills, including common short forms like "ML" and "DSA".</p></div>
+<div><h3>Gap report</h3><p>Shows matched skills, missing skills and a match percentage.</p></div>
+<div><h3>Custom roles</h3><p>Paste any job description to compare against it.</p></div></div></section>
+
+<section id="contact" class="panel"><h2>Contact</h2>
+<p>Questions or feedback? Write to <a href="mailto:hello@cvenhancer.example">hello@cvenhancer.example</a>.</p></section>
+</main>
+<footer>© CV Enhancer</footer>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

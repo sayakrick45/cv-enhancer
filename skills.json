@@ -1,0 +1,12 @@
+{
+"Python":["python"],"Java":["java"],"C":["c"],"C++":["c++","cpp"],"HTML":["html","html5"],"CSS":["css","css3"],
+"JavaScript":["javascript","js","ecmascript"],"TypeScript":["typescript"],"SQL":["sql"],"MySQL":["mysql"],"MongoDB":["mongodb"],
+"React":["react","reactjs","react.js"],"Node.js":["node.js","nodejs","node js"],"Flask":["flask"],"Django":["django"],
+"Spring Boot":["spring boot","springboot"],"Bootstrap":["bootstrap"],"REST API":["rest api","rest apis","restful","restful api"],
+"Machine Learning":["machine learning","ml"],"Deep Learning":["deep learning"],"TensorFlow":["tensorflow"],
+"Scikit-learn":["scikit-learn","sklearn","scikit learn"],"Pandas":["pandas"],"NumPy":["numpy"],"Statistics":["statistics","statistical analysis"],
+"Data Visualization":["data visualization","data visualisation","matplotlib","seaborn"],"Excel":["excel","ms excel"],
+"Power BI":["power bi","powerbi"],"Tableau":["tableau"],"Git":["git","github","gitlab"],"Docker":["docker"],"Linux":["linux"],
+"OOP":["oop","oops","object oriented programming","object-oriented programming"],
+"Data Structures and Algorithms":["data structures and algorithms","data structures","algorithms","dsa"]
+}
